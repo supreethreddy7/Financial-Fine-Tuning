@@ -1,0 +1,7 @@
+ML Algorithm,Prediction Accuracy,Time (s)
+Decision Tree,61.54,0.01
+Random Forest,57.69,0.24
+SVM RBF,47.44,0.0
+SVM Polynomial,43.59,0.0
+SVM Linear,39.74,0.0
+K-Means Clustering,39.74,0.03

@@ -1,0 +1,3 @@
+Regressor,MAE,R2,Time (s)
+SVR RBF,19.122,0.455,0.01
+Random Forest Regr,24.877,0.091,0.25

@@ -1,0 +1,26 @@
+{
+  "classification_selected": [
+    "Shares",
+    "Price",
+    "DollarVolume",
+    "TxnTimestamp"
+  ],
+  "classification_proxy": [
+    "Shares",
+    "Price",
+    "DollarVolume",
+    "TxnTimestamp"
+  ],
+  "regression_selected": [
+    "Price",
+    "DollarVolume",
+    "Month",
+    "TxnTimestamp"
+  ],
+  "regression_proxy": [
+    "Price",
+    "DollarVolume",
+    "Month",
+    "TxnTimestamp"
+  ]
+}
